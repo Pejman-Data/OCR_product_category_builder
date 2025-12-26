@@ -1,0 +1,7 @@
+{
+  "name": "OCR Hierarchy Architect",
+  "description": "A specialized tool for reconstructing nested product hierarchies from screenshots into structured CSV and JSON formats using Gemini Vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
